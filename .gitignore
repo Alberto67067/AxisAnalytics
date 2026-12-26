@@ -1,0 +1,20 @@
+# Lista de archivos admitidos para esta versión de Axis Analytics.
+# Si añades módulos, revisa su contenido antes de permitirlos aquí.
+/*
+!/.gitignore
+!/README.md
+!/index.html
+!/package.json
+!/package-lock.json
+!/tsconfig.json
+!/src/
+/src/*
+!/src/consultas.ts
+!/src/creadorTablas.ts
+!/src/database.ts
+!/src/esquema.ts
+!/src/importador.ts
+!/src/lector.ts
+!/src/lote.ts
+!/src/main.ts
+!/src/seleccion.ts

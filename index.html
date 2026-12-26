@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Axis Analytics · Importación</title>
+<style>
+*{box-sizing:border-box}body{max-width:760px;margin:auto;padding:5vh 20px;font:16px/1.5 system-ui;color:#193446;background:#f1f5f6}
+main{background:white;border:1px solid #dfe7ea;border-radius:20px;padding:clamp(16px,5vw,36px)}
+h1,h2{letter-spacing:-.04em;margin:8px 0}b{color:#087562;font-size:13px;letter-spacing:1px}
+p,footer{font-size:14px;color:#476174}#estado{padding:12px;background:#e6f5f1;color:#075c50;border-radius:8px}
+input{max-width:100%}input::file-selector-button{background:#0b635b;color:white;border:0;border-radius:8px;padding:12px;cursor:pointer}
+section{margin-top:24px}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:7px;border-bottom:1px solid #e1eaec}
+th:last-child,td:last-child{text-align:right}footer{margin-top:20px}
+</style></head>
+<body><main><b>AXIS ANALYTICS / LOCAL</b><h1>Respaldo del negocio</h1>
+<p id="estado" role="status">Abriendo DuckDB…</p>
+<input type="file" id="respaldo" accept=".woback" aria-label="Respaldo completo de AxisPOS" disabled>
+<footer>La base se guarda en este navegador. Conserva el archivo original y usa siempre respaldos completos del mismo negocio.</footer>
+</main><script type="module" src="/src/main.ts"></script></body></html>
